@@ -15,6 +15,7 @@ Scores are available for the following measures:
 
 ## Looking While Listening (LWL)
 * For English, CSS = Change Sensitive Score based on Item Response Theory (IRT) score, which you can use this as an index of change within the individual (e.g., test-retest) or comparing with your sample
+* For English, note that there are 10 experimental items. At least 6 responses for any of the non-experimental items must be completed for the individual to receive a score.
 * For Spanish, percentage correct = (# of items correct/# items completed) * 100
 
 ## Mullen Receptive (MR)
