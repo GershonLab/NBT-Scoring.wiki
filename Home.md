@@ -30,14 +30,46 @@ Scores are available for the following measures:
 * CSS based on IRT
 * Scores are available for ME in English and Spanish
 
+## Memory Task Learning (MTL)
+* CSS based on IRT
+* Scores are available for MTL in English and Spanish
+
+## Memory Task Test (MTT)
+* CSS based on IRT
+* Scores are available for MTT in English and Spanish
+
+## Visual Delayed Response (VDR)
+* CSS based on IRT
+* Scores are available for VDR in English and Spanish
+
+## Subitizing 
+* CSS based on IRT
+* Scores are available for Subitizing in English and Spanish
+
+## Verbal Arithmetic (VA)
+* CSS based on IRT
+* Scores are available for VA in English and Spanish
+
+## Who Has More (WHM)
+* CSS based on IRT
+* Scores are available for WHM in English and Spanish
+
+## Counting
+* CSS based on IRT
+* Scores are available for Counting in English and Spanish
+
+
 # Norm referenced (age-adjusted) scores and national percentiles of the child's score will be provided for
 * Mullen Receptive (1-42 months)
 * Mullen Expressive (1-42 months)
 * Language composite score (1-42 months), provided that MR and ME are completed
+* [IN PROGRESS] EF/Memory composite score (22-42 months)
+* [IN PROGRESS] Math composite score (25-42 months)
+* [IN PROGRESS] Cognition composite score (25-42 months)
 
 # File format
 There are three types of files most relevant for scoring: the narrow item exports (CSV), narrow registration exports (CSV), and gaze based data (JSON)
-* The narrow item exports are necessary to transform item-level data from LWL, MR, ME, and MVR
+* The narrow item exports are necessary to transform item-level data to measure-level scores
 * Narrow registration exports are necessary to obtain the participant's age for scoring measures that have different scoring rules by age (e.g., LWL English) as well as to calculate the norm-referenced age adjusted score
 * JSON data is necessary to calculate the EF scores based on the Familiarization portion of this task
 
