@@ -37,6 +37,7 @@ Counting | Math | CSS | CSS | 25-42 | -
 * In progress:
 > * Social-emotional functioning scores
 > * Motor scores
+> * Other Language scores
 
 # Composite scores
 
